@@ -10,7 +10,7 @@ ktor = "3.6.2"
 logback = "1.6.8"
 mockk = "1.14.12"
 mockwebserver = "5.5.1"
-openapi-generator = "7.27.0"
+openapi-generator = "7.28.0"
 slf4j = "2.0.20"
 
 [libraries]
